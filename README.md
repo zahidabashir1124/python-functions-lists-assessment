@@ -195,7 +195,7 @@ The following are planned test cases and expected outcomes. Run the programs wit
 
 ### Task 2: Class Marks Analyzer
 
-| Test Case | Input / Condition | Expected Result | Test Resut|
+| Test Case | Input / Condition | Expected Result | Test Result |
 |---|---|---|
 | TC01 | Five students with valid marks | Analyze class successfully | Pass |
 | TC02 | A mark is 100 | Accept the mark | Pass |
