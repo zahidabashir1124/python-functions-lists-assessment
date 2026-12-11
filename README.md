@@ -177,10 +177,9 @@ Marks Sorted (Highest to Lowest):
 
 The following are planned test cases and expected outcomes. Run the programs with these inputs and confirm the actual results before submission.
 
-### Task 1: Student Result Card Generator
 
 | Test Case | Input / Condition | Expected Result | Test Result |
-|---|---|---|
+|---|---|---|---|
 | TC01 | All five marks are 90 | 90.00%, A+, Pass | Pass |
 | TC02 | Percentage is 85% and all subjects are at least 40 | Grade A, Pass | Pass |
 | TC03 | Percentage is 75% and all subjects are at least 40 | Grade B, Pass | Pass |
@@ -193,10 +192,9 @@ The following are planned test cases and expected outcomes. Run the programs wit
 | TC10 | Enter letters in the roll number | Reject and ask again | Pass |
 | TC11 | Enter a name with surrounding spaces | Display cleaned, title-cased name | Pass |
 
-### Task 2: Class Marks Analyzer
 
 | Test Case | Input / Condition | Expected Result | Test Result |
-|---|---|---|
+|---|---|---|---|
 | TC01 | Five students with valid marks | Analyze class successfully | Pass |
 | TC02 | A mark is 100 | Accept the mark | Pass |
 | TC03 | A mark is 0 | Accept the mark | Pass |
@@ -209,6 +207,7 @@ The following are planned test cases and expected outcomes. Run the programs wit
 | TC10 | Two students share the lowest mark | Display both names | Pass |
 | TC11 | Students score above the average | Display their names | Pass |
 | TC12 | Enter zero or a negative student count | Reject and ask again | Pass |
+
 
 ### Test Results
 
