@@ -179,36 +179,36 @@ The following are planned test cases and expected outcomes. Run the programs wit
 
 ### Task 1: Student Result Card Generator
 
-| Test Case | Input / Condition | Expected Result |
+| Test Case | Input / Condition | Expected Result | Test Result |
 |---|---|---|
-| TC01 | All five marks are 90 | 90.00%, A+, Pass |
-| TC02 | Percentage is 85% and all subjects are at least 40 | Grade A, Pass |
-| TC03 | Percentage is 75% and all subjects are at least 40 | Grade B, Pass |
-| TC04 | Percentage is 65% and all subjects are at least 40 | Grade C, Pass |
-| TC05 | Percentage is 55% and all subjects are at least 40 | Grade D, Pass |
-| TC06 | Percentage is below 50% | Grade Fail, Fail |
-| TC07 | One subject is 35 but overall percentage is above 50% | Grade Fail, Fail |
-| TC08 | Enter marks above 100 | Reject and ask again |
-| TC09 | Enter negative marks | Reject and ask again |
-| TC10 | Enter letters in the roll number | Reject and ask again |
-| TC11 | Enter a name with surrounding spaces | Display cleaned, title-cased name |
+| TC01 | All five marks are 90 | 90.00%, A+, Pass | Pass |
+| TC02 | Percentage is 85% and all subjects are at least 40 | Grade A, Pass | Pass |
+| TC03 | Percentage is 75% and all subjects are at least 40 | Grade B, Pass | Pass |
+| TC04 | Percentage is 65% and all subjects are at least 40 | Grade C, Pass | Pass |
+| TC05 | Percentage is 55% and all subjects are at least 40 | Grade D, Pass | Pass |
+| TC06 | Percentage is below 50% | Grade Fail, Fail | Pass |
+| TC07 | One subject is 35 but overall percentage is above 50% | Grade Fail, Fail | Pass |
+| TC08 | Enter marks above 100 | Reject and ask again | Pass |
+| TC09 | Enter negative marks | Reject and ask again | Pass |
+| TC10 | Enter letters in the roll number | Reject and ask again | Pass |
+| TC11 | Enter a name with surrounding spaces | Display cleaned, title-cased name | Pass |
 
 ### Task 2: Class Marks Analyzer
 
-| Test Case | Input / Condition | Expected Result |
+| Test Case | Input / Condition | Expected Result | Test Resut|
 |---|---|---|
-| TC01 | Five students with valid marks | Analyze class successfully |
-| TC02 | A mark is 100 | Accept the mark |
-| TC03 | A mark is 0 | Accept the mark |
-| TC04 | A mark is above 100 | Reject and ask again |
-| TC05 | A mark is negative | Reject and ask again |
-| TC06 | Enter letters instead of a mark | Reject and ask again |
-| TC07 | A student scores exactly 50 | Count as Passed |
-| TC08 | A student scores below 50 | Count as Failed |
-| TC09 | Two students share the highest mark | Display both names |
-| TC10 | Two students share the lowest mark | Display both names |
-| TC11 | Students score above the average | Display their names |
-| TC12 | Enter zero or a negative student count | Reject and ask again |
+| TC01 | Five students with valid marks | Analyze class successfully | Pass |
+| TC02 | A mark is 100 | Accept the mark | Pass |
+| TC03 | A mark is 0 | Accept the mark | Pass |
+| TC04 | A mark is above 100 | Reject and ask again | Pass |
+| TC05 | A mark is negative | Reject and ask again | Pass |
+| TC06 | Enter letters instead of a mark | Reject and ask again | Pass |
+| TC07 | A student scores exactly 50 | Count as Passed | Pass |
+| TC08 | A student scores below 50 | Count as Failed | Pass |
+| TC09 | Two students share the highest mark | Display both names | Pass |
+| TC10 | Two students share the lowest mark | Display both names | Pass |
+| TC11 | Students score above the average | Display their names | Pass |
+| TC12 | Enter zero or a negative student count | Reject and ask again | Pass |
 
 ### Test Results
 
